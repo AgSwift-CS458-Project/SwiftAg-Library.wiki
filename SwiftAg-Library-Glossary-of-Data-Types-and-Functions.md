@@ -56,8 +56,8 @@
     * [void Graph::generateDelaunayTriangulation()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Graph#void-graphgeneratedelaunaytriangulation)
     * [void Graph::bowyerWatsonTriangulation()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Graph#void-graphbowyerwatsontriangulation)
 
-* ### [MeshComparator]()
-    * [MeshComparator::MeshComparator(Graph* _g1, Graph* _g2)]()
-    * [void MeshComparator::calculateCutFill(double _stepResolution)]()
-    * [double MeshComparator::getCutAmount()]()
-    * [double MeshComparator::getFillAmount()]()
+* ### [MeshComparator](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/MeshComparator)
+    * [MeshComparator::MeshComparator(Graph* _g1, Graph* _g2)](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/MeshComparator#meshcomparatormeshcomparatorgraph-_g1-graph-_g2)
+    * [void MeshComparator::calculateCutFill(double _stepResolution)](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/MeshComparator#meshcomparatorcalculatecutfill)
+    * [double MeshComparator::getCutAmount()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/MeshComparator#meshcomparatorgetcutamount)
+    * [double MeshComparator::getFillAmount()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/MeshComparator#meshcomparatorgetfillvolume)
