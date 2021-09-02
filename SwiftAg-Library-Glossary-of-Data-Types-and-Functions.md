@@ -2,14 +2,14 @@
 
 ### Data Types:
 
-* ### [Point]()
-    * [Point::Point()]()
-    * [Point::Point(double _x, double _y, double _height)]()
-    * [double Point::get_x()]()
-    * [double Point::get_y()]()
-    * [double Point::get_height()]()
-    * [double Point::distance(Point* _p)]()
-    * [bool Point::operator==(Point* _p)]()
+* ### [Point](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point)
+    * [Point::Point()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point#pointpoint)
+    * [Point::Point(double _x, double _y, double _height)](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point#pointpointdouble-_x-double-_y-double-_height)
+    * [double Point::get_x()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point#double-pointget_x)
+    * [double Point::get_y()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point#double-pointget_y)
+    * [double Point::get_height()](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point#double-pointget_height)
+    * [double Point::distance(Point* _p)](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point#double-pointdistancepoint-_p)
+    * [bool Point::operator==(Point* _p)](https://github.com/AgSwift-CS458-Project/SwiftAg-Library/wiki/Point#bool-pointoperatorpoint-_p)
 
 * ### [Edge]()
     * [Edge::Edge(Point* _a, Point* _b)]()
