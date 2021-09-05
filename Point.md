@@ -24,8 +24,8 @@
 * ### double Point::get_height()
    * Returns the height of the point.
 
-* ### double Point::distance(Point* _p)
+* ### double Point::distance(Point& _p)
    * Calculates and returns the distance between the point and the point given in the parameter
 
-* ### bool Point::operator==(Point* _p)
+* ### bool Point::operator==(Point& _p)
    * Tests if the point is equal to the point given by the parameter.
