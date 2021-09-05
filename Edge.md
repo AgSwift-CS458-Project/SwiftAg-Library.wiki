@@ -12,7 +12,7 @@
 * ### Edge::Edge()
    * An empty constructor function. Creates two empty points and sets A and B to those points.
 
-* ### Edge::Edge(Point* _a, Point* _b)
+* ### Edge::Edge(Point& _a, Point& _b)
    * A constructor function which sets the end points to the points given by the parameters
 
 * ### Point* Edge::get_a()
@@ -27,14 +27,14 @@
 * ### bool Edge::getDelete()
    * Returns the value of the canDelete member.
 
-* ### bool Edge::containsPoint(Point* _p)
+* ### bool Edge::containsPoint(Point& _p)
    * Returns true if the edge contains the point given by the parameter; returns false if it does not contain the point.
 
 * ### double Edge::length()
    * Calculates and returns the length of the edge
 
-* ### bool Edge::intersects(Edge* _e)
+* ### bool Edge::intersects(Edge& _e)
    * Returns true if this edge and the edge given by the parameter intersect with each other, but not at a shared end point.
 
-* ### bool Edge::operator==(Edge* _e)
+* ### bool Edge::operator==(Edge& _e)
    * Returns true if this edge and the edge given by the parameter are equivalent. This should return true if the end points are flipped.
